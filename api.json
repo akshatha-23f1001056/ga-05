@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "email": "23f1001056@ds.study.iitm.ac.in",
+    "version": "33747b7d"
+  },
+  "products": [
+  {
+    "id": "prod-33747b7d-001",
+    "name": "Elite Item 1",
+    "category": "home",
+    "price": 406.52,
+    "stock": 91,
+    "rating": 4.6
+  },
+  {
+    "id": "prod-33747b7d-002",
+    "name": "Elite Item 2",
+    "category": "clothing",
+    "price": 494.57,
+    "stock": 183,
+    "rating": 1.1
+  },
+  {
+    "id": "prod-33747b7d-003",
+    "name": "Premium Item 3",
+    "category": "clothing",
+    "price": 48.75,
+    "stock": 0,
+    "rating": 3.6
+  },
+  {
+    "id": "prod-33747b7d-004",
+    "name": "Standard Item 4",
+    "category": "home",
+    "price": 402.73,
+    "stock": 53,
+    "rating": 1.2
+  },
+  {
+    "id": "prod-33747b7d-005",
+    "name": "Basic Item 5",
+    "category": "sports",
+    "price": 396.91,
+    "stock": 156,
+    "rating": 2.5
+  },
+  {
+    "id": "prod-33747b7d-006",
+    "name": "Elite Item 6",
+    "category": "books",
+    "price": 68.39,
+    "stock": 2,
+    "rating": 2.2
+  },
+  {
+    "id": "prod-33747b7d-007",
+    "name": "Standard Item 7",
+    "category": "books",
+    "price": 335.98,
+    "stock": 87,
+    "rating": 2.8
+  },
+  {
+    "id": "prod-33747b7d-008",
+    "name": "Pro Item 8",
+    "category": "clothing",
+    "price": 436.39,
+    "stock": 75,
+    "rating": 3.6
+  },
+  {
+    "id": "prod-33747b7d-009",
+    "name": "Pro Item 9",
+    "category": "books",
+    "price": 210.59,
+    "stock": 133,
+    "rating": 2.8
+  },
+  {
+    "id": "prod-33747b7d-010",
+    "name": "Elite Item 10",
+    "category": "electronics",
+    "price": 288.29,
+    "stock": 123,
+    "rating": 1.8
+  },
+  {
+    "id": "prod-33747b7d-011",
+    "name": "Standard Item 11",
+    "category": "books",
+    "price": 308.18,
+    "stock": 104,
+    "rating": 3.9
+  },
+  {
+    "id": "prod-33747b7d-012",
+    "name": "Pro Item 12",
+    "category": "books",
+    "price": 141.25,
+    "stock": 180,
+    "rating": 2
+  },
+  {
+    "id": "prod-33747b7d-013",
+    "name": "Premium Item 13",
+    "category": "books",
+    "price": 184.26,
+    "stock": 87,
+    "rating": 3.6
+  },
+  {
+    "id": "prod-33747b7d-014",
+    "name": "Pro Item 14",
+    "category": "home",
+    "price": 83.67,
+    "stock": 52,
+    "rating": 4
+  },
+  {
+    "id": "prod-33747b7d-015",
+    "name": "Premium Item 15",
+    "category": "books",
+    "price": 290.49,
+    "stock": 119,
+    "rating": 1.1
+  },
+  {
+    "id": "prod-33747b7d-016",
+    "name": "Basic Item 16",
+    "category": "books",
+    "price": 322.37,
+    "stock": 197,
+    "rating": 3.8
+  },
+  {
+    "id": "prod-33747b7d-017",
+    "name": "Pro Item 17",
+    "category": "books",
+    "price": 142.06,
+    "stock": 73,
+    "rating": 2.3
+  },
+  {
+    "id": "prod-33747b7d-018",
+    "name": "Premium Item 18",
+    "category": "clothing",
+    "price": 497.18,
+    "stock": 37,
+    "rating": 2.5
+  },
+  {
+    "id": "prod-33747b7d-019",
+    "name": "Pro Item 19",
+    "category": "sports",
+    "price": 162.65,
+    "stock": 84,
+    "rating": 2.2
+  },
+  {
+    "id": "prod-33747b7d-020",
+    "name": "Premium Item 20",
+    "category": "home",
+    "price": 304.99,
+    "stock": 93,
+    "rating": 3.3
+  },
+  {
+    "id": "prod-33747b7d-021",
+    "name": "Standard Item 21",
+    "category": "home",
+    "price": 476.48,
+    "stock": 165,
+    "rating": 4.2
+  },
+  {
+    "id": "prod-33747b7d-022",
+    "name": "Standard Item 22",
+    "category": "books",
+    "price": 271.74,
+    "stock": 71,
+    "rating": 2.9
+  },
+  {
+    "id": "prod-33747b7d-023",
+    "name": "Standard Item 23",
+    "category": "home",
+    "price": 69.51,
+    "stock": 136,
+    "rating": 2.3
+  }
+],
+ "aggregations": {
+  "home": {
+    "count": 6,
+    "inventoryValue": 179125.48
+  },
+  "clothing": {
+    "count": 4,
+    "inventoryValue": 141631.22
+  },
+  "sports": {
+    "count": 2,
+    "inventoryValue": 75580.56
+  },
+  "books": {
+    "count": 10,
+    "inventoryValue": 258620.97
+  },
+  "electronics": {
+    "count": 1,
+    "inventoryValue": 35459.67
+  }
+}
+
+}
+
